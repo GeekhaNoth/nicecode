@@ -1,4 +1,4 @@
-# nicecode
+# Nice code
 List of some codes I've created
 
 - Game manager for a small simulation game for a school project: [Link to the code](https://github.com/Nanemaru/ObjectiveHapiness/blob/main/Assets/Scripts/GameManager.cs)
